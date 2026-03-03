@@ -2,8 +2,6 @@
 
 A full-stack application that analyzes **context-free grammars (CFGs)** using **LR(1) parsing**. The system calculates **FIRST & FOLLOW sets**, builds LR(1) item sets, generates the **LR(1) parsing table**, detects grammar ambiguity (shift/reduce or reduce/reduce conflicts), and supports **parse simulation** for input strings.
 
-This tool is ideal for learning, debugging, and visualizing grammar analysis in compilers and formal languages. :contentReference[oaicite:0]{index=0}
-
 
 ## 🚀 Project Overview
 
